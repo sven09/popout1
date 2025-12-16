@@ -1,8 +1,8 @@
-# supastarter for Next.js
+# PopOut1
 
-supastarter is the ultimate starter kit for production-ready, scalable SaaS applications.
+PopOut1 is the ultimate starter kit for production-ready, scalable SaaS applications.
 
 ## Helpful links
 
-- [📘 Documentation](https://supastarter.dev/docs/nextjs)
-- [🚀 Demo](https://demo.supastarter.dev)
+- [📘 Documentation](/docs)
+- [🚀 Demo](https://demo.popout1.com)

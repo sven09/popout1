@@ -33,7 +33,7 @@ import { useTranslations } from "next-intl";
 import { useTheme } from "next-themes";
 import { useState } from "react";
 
-export function UserMenu({ showUserName }: { showUserName?: boolean }) {
+export function UserMenu({ showUserName }: { showUserName?: boolean; }) {
 	const t = useTranslations();
 	const { user } = useSession();
 	const { setTheme: setCurrentTheme, theme: currentTheme } = useTheme();
@@ -151,10 +151,10 @@ export function UserMenu({ showUserName }: { showUserName?: boolean }) {
 				</DropdownMenuItem>
 
 				<DropdownMenuItem asChild>
-					<a href="https://supastarter.dev/docs/nextjs">
+					<Link href="/docs">
 						<BookIcon className="mr-2 size-4" />
 						{t("app.userMenu.documentation")}
-					</a>
+					</Link>
 				</DropdownMenuItem>
 
 				<DropdownMenuItem asChild>

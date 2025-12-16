@@ -25,7 +25,7 @@
 ### React & Next.js Patterns
 - Favor React Server Components; only add `"use client"` when interactivity or browser APIs demand it.
 - Wrap client components in `Suspense` with a tailored fallback.
-- Use Next.js data-fetching primitives (Route Handlers, Server Actions, `fetch` with caching tags) per [supastarter docs](https://supastarter.dev/docs/nextjs).
+- Use Next.js data-fetching primitives (Route Handlers, Server Actions, `fetch` with caching tags) per [PopOut1 docs](/docs).
 - colocate route-specific helpers under the route directory; share cross-route logic via `apps/web/modules`.
 - Handle errors with `notFound()`, `redirect()`, or custom error boundaries instead of throwing raw errors.
 

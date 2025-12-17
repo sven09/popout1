@@ -19,32 +19,18 @@ export function usePlanData() {
 			title: t("pricing.products.free.title"),
 			description: t("pricing.products.free.description"),
 			features: [
-				t("pricing.products.free.features.anotherFeature"),
-				t("pricing.products.free.features.limitedSupport"),
+				t("pricing.products.free.features.threePosts"),
+				t("pricing.products.free.features.watermarks"),
 			],
 		},
-		pro: {
-			title: t("pricing.products.pro.title"),
-			description: t("pricing.products.pro.description"),
+		payAsYouGo: {
+			title: t("pricing.products.payAsYouGo.title"),
+			description: t("pricing.products.payAsYouGo.description"),
 			features: [
-				t("pricing.products.pro.features.anotherFeature"),
-				t("pricing.products.pro.features.fullSupport"),
-			],
-		},
-		enterprise: {
-			title: t("pricing.products.enterprise.title"),
-			description: t("pricing.products.enterprise.description"),
-			features: [
-				t("pricing.products.enterprise.features.unlimitedProjects"),
-				t("pricing.products.enterprise.features.enterpriseSupport"),
-			],
-		},
-		lifetime: {
-			title: t("pricing.products.lifetime.title"),
-			description: t("pricing.products.lifetime.description"),
-			features: [
-				t("pricing.products.lifetime.features.noRecurringCosts"),
-				t("pricing.products.lifetime.features.extendSupport"),
+				t("pricing.products.payAsYouGo.features.tenPosts"),
+				t("pricing.products.payAsYouGo.features.noWatermarks"),
+				t("pricing.products.payAsYouGo.features.fiveIterations"),
+				t("pricing.products.payAsYouGo.features.oneEuroPerPost"),
 			],
 		},
 	};

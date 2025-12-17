@@ -27,5 +27,6 @@
 	},
 	"[prisma]": {
 		"editor.defaultFormatter": "Prisma.prisma"
-	}
+	},
+	"i18next.i18nPaths": "/Users/sven/dev/projekt/popout1/packages/i18n,/Users/sven/dev/projekt/popout1/packages/i18n/translations,/Users/sven/dev/projekt/popout1/apps/web/modules/i18n"
 }

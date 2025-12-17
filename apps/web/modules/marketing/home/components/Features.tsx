@@ -5,7 +5,7 @@ import { cn } from "@ui/lib";
 import {
 	CloudIcon,
 	ComputerIcon,
-	Image,
+	Image as ImageIcon,
 	Sparkles,
 	Video,
 	WandIcon,
@@ -41,7 +41,7 @@ export const featureTabs: Array<{
 		icon: Video,
 		subtitle: "Create engaging video content for social media.",
 		description:
-			"Upload, edit, and enhance your videos with professional tools. Add captions, transitions, and effects to make your posts stand out on Instagram, TikTok, Twitter, and more.",
+			"Upload, edit, and enhance your videos with professional tools. Add captions, transitions, and effects to make your posts stand out on LinkedIn.",
 		stack: [],
 		image: heroImage,
 		imageBorder: false,
@@ -49,7 +49,7 @@ export const featureTabs: Array<{
 			{
 				title: "Easy Upload",
 				description:
-					"Drag and drop your videos or import from cloud storage. Support for all major video formats.",
+					"Drag and drop your videos or import from cloud storage. MP4 format supported.",
 				icon: CloudIcon,
 			},
 			{
@@ -59,9 +59,9 @@ export const featureTabs: Array<{
 				icon: WandIcon,
 			},
 			{
-				title: "Multi-Platform",
+				title: "Download & Publish",
 				description:
-					"Export videos optimized for Instagram, TikTok, YouTube Shorts, and other social platforms.",
+					"Download your finished videos and publish them on LinkedIn. Optimized for LinkedIn's format requirements.",
 				icon: MobileIcon,
 			},
 		],
@@ -71,7 +71,8 @@ export const featureTabs: Array<{
 		title: "Animations",
 		icon: Sparkles,
 		subtitle: "Bring your posts to life with stunning animations.",
-		description: "Add dynamic animations, transitions, and effects to your images and videos. Create eye-catching content that captures attention and drives engagement.",
+		description:
+			"Add dynamic animations, transitions, and effects to your images and videos. Create eye-catching content that captures attention and drives engagement.",
 		stack: [],
 		image: heroImage,
 		imageBorder: false,
@@ -99,7 +100,7 @@ export const featureTabs: Array<{
 	{
 		id: "feature3",
 		title: "Media Library",
-		icon: Image,
+		icon: ImageIcon,
 		subtitle: "Organize and manage all your content in one place.",
 		description:
 			"Keep track of all your posts, videos, images, and animations. Organize by tags, categories, or projects. Access your content from anywhere.",
@@ -139,7 +140,8 @@ export function Features() {
 						Everything you need to create amazing posts
 					</h2>
 					<p className="mt-6 text-balance text-lg opacity-50">
-						Powerful tools to create, edit, and share stunning social media content with videos and animations.
+						Powerful tools to create, edit, and share stunning
+						social media content with videos and animations.
 					</p>
 				</div>
 

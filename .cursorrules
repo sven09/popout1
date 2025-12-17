@@ -12,19 +12,14 @@ This is a social media post creation platform focused on creating posts with vid
 - Video and animation support is a core feature
 
 ### Media Handling
-- Video files: MP4, MOV, AVI, WebM formats
+- Video files: MP4 format only
 - Image files: Standard formats (PNG, JPG, WebP)
 - Audio files: For voiceovers and background music
 - Storage: All media is stored in cloud storage (S3-compatible)
 - Optimization: Automatic optimization for different social media platforms
 
 ### Social Media Platforms
-- Instagram (posts, stories, reels)
-- TikTok
-- Twitter/X
-- Facebook
-- LinkedIn
-- YouTube Shorts
+- LinkedIn (currently the only supported platform)
 
 ### Animation & Effects
 - Animation presets (fades, slides, zooms, particle effects)
@@ -58,6 +53,7 @@ This is a social media post creation platform focused on creating posts with vid
 
 ### Media Upload
 - Always validate file types and sizes before upload
+- Only accept MP4 format for video files
 - Use streaming uploads for large video files
 - Implement progress indicators for uploads
 - Store original files and generate optimized versions
@@ -114,10 +110,11 @@ This is a social media post creation platform focused on creating posts with vid
 4. Return optimized file or URL
 
 ## Testing
-- Test with various video formats and sizes
+- Test with MP4 video format and various sizes
 - Test animation performance on different devices
 - Test upload limits and error handling
 - Test platform-specific export formats
+- Test file validation to reject non-MP4 video files
 
 ## Dependencies
 - Video processing: Consider libraries like `ffmpeg` or cloud services

@@ -7,27 +7,12 @@ export function FaqSection({ className }: { className?: string }) {
 	const items = [
 		{
 			question: "What video formats are supported?",
-			answer: "We support all major video formats including MP4, MOV, AVI, and WebM. Videos are automatically optimized for social media platforms.",
+			answer: "We support MP4 video format. Videos are automatically optimized for LinkedIn.",
 		},
-		{
-			question: "Can I use my own videos and images?",
-			answer: "Yes! You can upload your own media files or use our built-in library of stock videos and images. All your content is stored securely in the cloud.",
-		},
-		{
-			question: "How do animations work?",
-			answer: "Our animation tools let you add dynamic effects to your posts. Choose from preset animations or create custom ones using our timeline editor. All animations are optimized for smooth playback.",
-		},
+
 		{
 			question: "Which social media platforms are supported?",
-			answer: "You can create posts optimized for Instagram, TikTok, Twitter, Facebook, LinkedIn, and YouTube Shorts. Each platform has specific size and format requirements that we handle automatically.",
-		},
-		{
-			question: "Is there a limit on file size?",
-			answer: "File size limits depend on your plan. Free plans have basic limits, while paid plans offer higher limits for larger video files and more storage space.",
-		},
-		{
-			question: "Can I schedule posts?",
-			answer: "Yes! You can schedule your posts to be published at specific times across different social media platforms. Manage all your content from one dashboard.",
+			answer: "Currently, we support LinkedIn. Videos are optimized for LinkedIn's format requirements automatically.",
 		},
 	];
 

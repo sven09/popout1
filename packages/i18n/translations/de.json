@@ -457,46 +457,23 @@
 		"month": "Monat",
 		"monthly": "Monatlich",
 		"products": {
-			"basic": {
-				"description": "Perfekt für den Einstieg",
-				"features": {
-					"anotherFeature": "Ein weiteres erstaunliches Merkmal",
-					"limitedSupport": "Begrenzter Support"
-				},
-				"title": "Basic"
-			},
-			"enterprise": {
-				"description": "Maßgeschneiderter Plan für deine Anforderungen",
-				"features": {
-					"enterpriseSupport": "Support für Unternehmen",
-					"unlimitedProjects": "Unbegrenzte Projekte"
-				},
-				"title": "Enterprise"
-			},
 			"free": {
-				"description": "Kostenloser Start",
+				"description": "3 Beiträge mit Wasserzeichen für LinkedIn",
 				"features": {
-					"anotherFeature": "Ein weiteres erstaunliches Merkmal",
-					"limitedSupport": "Begrenzter Support"
+					"threePosts": "3 Beiträge pro Monat",
+					"watermarks": "Beiträge enthalten Wasserzeichen"
 				},
 				"title": "Free"
 			},
-			"lifetime": {
-				"description": "Einmal kaufen. Für immer verwenden.",
+			"payAsYouGo": {
+				"description": "10 EUR für 10 Beiträge",
 				"features": {
-					"extendSupport": "Erweiterter Support",
-					"noRecurringCosts": "Keine wiederkehrenden Kosten"
+					"tenPosts": "10 Beiträge enthalten",
+					"noWatermarks": "Keine Wasserzeichen",
+					"fiveIterations": "5 Iterationen pro Beitrag",
+					"oneEuroPerPost": "1 EUR pro Beitrag"
 				},
-				"title": "Lifetime"
-			},
-			"pro": {
-				"description": "Am besten für Teams",
-				"features": {
-					"anotherFeature": "Ein weiteres erstaunliches Merkmal",
-					"fiveMembers": "Bis zu 5 Mitglieder",
-					"fullSupport": "Voller Support"
-				},
-				"title": "Pro"
+				"title": "Pay As You Go"
 			}
 		},
 		"purchase": "Kaufen",

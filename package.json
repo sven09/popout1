@@ -9,7 +9,9 @@
 		"lint": "biome lint . ",
 		"check": "biome check",
 		"clean": "turbo clean",
-		"format": "biome format . --write"
+		"format": "biome format . --write",
+		"db:generate": "pnpm --filter @repo/database generate",
+		"db:push": "pnpm --filter @repo/database push"
 	},
 	"engines": {
 		"node": ">=20"

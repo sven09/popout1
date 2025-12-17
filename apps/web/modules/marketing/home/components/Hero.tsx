@@ -18,18 +18,17 @@ export function Hero() {
 							New:
 						</span>
 						<span className="ml-1 block font-medium text-foreground">
-							Amazing feature of your SaaS
+							AI-powered video animations
 						</span>
 					</div>
 				</div>
 
 				<h1 className="mx-auto max-w-3xl text-balance font-bold text-5xl lg:text-7xl">
-					Your revolutionary Next.js SaaS
+					Create stunning social media posts with videos and animations
 				</h1>
 
 				<p className="mx-auto mt-4 max-w-lg text-balance text-foreground/60 text-lg">
-					This is a demo application built with PopOut1. It will
-					save you a lot of time and effort building your next SaaS.
+					Transform your content into eye-catching social media posts. Add videos, animations, and dynamic effects to make your posts stand out and engage your audience.
 				</p>
 
 				<div className="mt-6 flex flex-col items-center justify-center gap-3 md:flex-row">

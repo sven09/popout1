@@ -1,0 +1,132 @@
+# Cursor Rules for Social Media Post Creation Platform
+
+## Project Context
+This is a social media post creation platform focused on creating posts with videos and animations. The platform allows users to create, edit, and manage social media content with rich media support.
+
+## Key Domain Concepts
+
+### Post Items
+- Posts can contain videos, images, audio, documents, and links
+- Each post item has metadata: title, content, tags, category, type, and credits
+- Posts support JSON data for flexible content structure
+- Video and animation support is a core feature
+
+### Media Handling
+- Video files: MP4, MOV, AVI, WebM formats
+- Image files: Standard formats (PNG, JPG, WebP)
+- Audio files: For voiceovers and background music
+- Storage: All media is stored in cloud storage (S3-compatible)
+- Optimization: Automatic optimization for different social media platforms
+
+### Social Media Platforms
+- Instagram (posts, stories, reels)
+- TikTok
+- Twitter/X
+- Facebook
+- LinkedIn
+- YouTube Shorts
+
+### Animation & Effects
+- Animation presets (fades, slides, zooms, particle effects)
+- Custom animations with timeline editor
+- Real-time preview
+- Platform-specific optimizations
+
+## Code Patterns
+
+### Database Schema
+- `PostItem` model in `packages/database/prisma/schema.prisma` contains:
+  - `video`, `image`, `audio`, `document`, `link` fields
+  - `tags` array for categorization
+  - `type` field for content type
+  - `jsonData` for flexible metadata
+  - `credits` for usage tracking
+
+### API Routes
+- All API routes are in `packages/api/modules/`
+- Follow the existing orpc pattern for API endpoints
+- Handle file uploads for videos, images, and audio
+- Implement proper validation for media files
+
+### Frontend Components
+- Marketing pages in `apps/web/modules/marketing/`
+- Homepage components emphasize video and animation features
+- Use Next.js Image and video components for optimized media display
+- Implement lazy loading for media-heavy pages
+
+## Best Practices
+
+### Media Upload
+- Always validate file types and sizes before upload
+- Use streaming uploads for large video files
+- Implement progress indicators for uploads
+- Store original files and generate optimized versions
+
+### Video Processing
+- Consider using background jobs for video processing
+- Generate thumbnails for videos
+- Support multiple quality/resolution options
+- Implement transcoding for platform-specific formats
+
+### Animation
+- Keep animation data lightweight (use JSON for animation keyframes)
+- Support both preset and custom animations
+- Ensure animations are performant on mobile devices
+- Provide preview functionality before final export
+
+### Performance
+- Optimize images using Next.js Image component
+- Use WebP format when possible
+- Implement lazy loading for media galleries
+- Cache processed media files
+
+### Security
+- Validate all file uploads (type, size, content)
+- Sanitize user-generated content
+- Implement rate limiting for uploads
+- Use secure storage for media files
+
+## Naming Conventions
+- Use `postItem` or `post` for post-related entities
+- Use `video`, `image`, `animation` prefixes for media-related functions
+- Use `create`, `update`, `delete`, `get` prefixes for CRUD operations
+- Use descriptive names: `createPostWithVideo`, `addAnimationToPost`
+
+## Common Tasks
+
+### Creating a Post with Video
+1. Validate video file (type, size)
+2. Upload to storage provider
+3. Create PostItem record with video URL
+4. Generate thumbnail if needed
+5. Return post data to client
+
+### Adding Animations
+1. Store animation data in `jsonData` field
+2. Use timeline-based animation format
+3. Support both preset and custom animations
+4. Provide preview API endpoint
+
+### Platform-Specific Export
+1. Check platform requirements (size, format, duration)
+2. Transcode video if needed
+3. Apply platform-specific optimizations
+4. Return optimized file or URL
+
+## Testing
+- Test with various video formats and sizes
+- Test animation performance on different devices
+- Test upload limits and error handling
+- Test platform-specific export formats
+
+## Dependencies
+- Video processing: Consider libraries like `ffmpeg` or cloud services
+- Animation: Use CSS animations, Web Animations API, or libraries like Framer Motion
+- Storage: S3-compatible storage (configured in `packages/storage`)
+
+## Notes
+- The `PostItem` model already supports videos, images, audio, and flexible JSON data
+- Credits system is in place for usage tracking
+- Tags and categories help with organization
+- Consider implementing a media library/asset management system
+

@@ -76,6 +76,12 @@ export const AiChatScalarFieldEnumSchema = z.enum(['id', 'organizationId', 'user
 
 export type AiChatScalarFieldEnum = z.infer<typeof AiChatScalarFieldEnumSchema>;
 
+// File: PostItemScalarFieldEnum.schema.ts
+
+export const PostItemScalarFieldEnumSchema = z.enum(['id', 'postId', 'userId', 'createdAt', 'updatedAt', 'title', 'content', 'image', 'video', 'audio', 'document', 'link', 'tags', 'category', 'type', 'jsonData', 'credits'])
+
+export type PostItemScalarFieldEnum = z.infer<typeof PostItemScalarFieldEnumSchema>;
+
 // File: SortOrder.schema.ts
 
 export const SortOrderSchema = z.enum(['asc', 'desc'])
@@ -87,6 +93,12 @@ export type SortOrder = z.infer<typeof SortOrderSchema>;
 export const JsonNullValueInputSchema = z.enum(['JsonNull'])
 
 export type JsonNullValueInput = z.infer<typeof JsonNullValueInputSchema>;
+
+// File: NullableJsonNullValueInput.schema.ts
+
+export const NullableJsonNullValueInputSchema = z.enum(['DbNull', 'JsonNull'])
+
+export type NullableJsonNullValueInput = z.infer<typeof NullableJsonNullValueInputSchema>;
 
 // File: QueryMode.schema.ts
 
@@ -296,4 +308,29 @@ export const AiChatSchema = z.object({
 });
 
 export type AiChatType = z.infer<typeof AiChatSchema>;
+
+
+// File: PostItem.schema.ts
+
+export const PostItemSchema = z.object({
+  id: z.string(),
+  postId: z.string(),
+  userId: z.string(),
+  createdAt: z.date(),
+  updatedAt: z.date(),
+  title: z.string(),
+  content: z.string(),
+  image: z.string().nullish(),
+  video: z.string().nullish(),
+  audio: z.string().nullish(),
+  document: z.string().nullish(),
+  link: z.string().nullish(),
+  tags: z.array(z.string()),
+  category: z.string().nullish(),
+  type: z.string(),
+  jsonData: z.unknown().refine((val) => { const getDepth = (obj: unknown, depth: number = 0): number => { if (depth > 10) return depth; if (obj === null || typeof obj !== 'object') return depth; const values = Object.values(obj as Record<string, unknown>); if (values.length === 0) return depth; return Math.max(...values.map(v => getDepth(v, depth + 1))); }; return getDepth(val) <= 10; }, "JSON nesting depth exceeds maximum of 10").nullish(),
+  credits: z.number().int(),
+});
+
+export type PostItemType = z.infer<typeof PostItemSchema>;
 

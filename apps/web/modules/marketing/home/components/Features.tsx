@@ -5,8 +5,9 @@ import { cn } from "@ui/lib";
 import {
 	CloudIcon,
 	ComputerIcon,
-	PaperclipIcon,
-	StarIcon,
+	Image,
+	Sparkles,
+	Video,
 	WandIcon,
 } from "lucide-react";
 import Image, { type StaticImageData } from "next/image";
@@ -36,93 +37,93 @@ export const featureTabs: Array<{
 }> = [
 	{
 		id: "feature1",
-		title: "Feature 1",
-		icon: StarIcon,
-		subtitle: "Do more with our amazing SaaS.",
+		title: "Video Posts",
+		icon: Video,
+		subtitle: "Create engaging video content for social media.",
 		description:
-			"This is a brilliant feature. And below you can see some reasons why. This is basically just a dummy text.",
+			"Upload, edit, and enhance your videos with professional tools. Add captions, transitions, and effects to make your posts stand out on Instagram, TikTok, Twitter, and more.",
 		stack: [],
 		image: heroImage,
 		imageBorder: false,
 		highlights: [
 			{
-				title: "Benefit 1",
+				title: "Easy Upload",
 				description:
-					"This is an awesome benefit. And below you can see some reasons why. This is basically just a dummy text.",
+					"Drag and drop your videos or import from cloud storage. Support for all major video formats.",
+				icon: CloudIcon,
+			},
+			{
+				title: "Quick Editing",
+				description:
+					"Trim, crop, and enhance your videos with our intuitive editing tools. No professional skills required.",
 				icon: WandIcon,
 			},
 			{
-				title: "Benefit 2",
+				title: "Multi-Platform",
 				description:
-					"This is an awesome benefit. And below you can see some reasons why. This is basically just a dummy text.",
-				icon: ComputerIcon,
-			},
-			{
-				title: "Benefit 3",
-				description:
-					"This is an awesome benefit. And below you can see some reasons why. This is basically just a dummy text.",
+					"Export videos optimized for Instagram, TikTok, YouTube Shorts, and other social platforms.",
 				icon: MobileIcon,
 			},
 		],
 	},
 	{
 		id: "feature2",
-		title: "Feature 2",
-		icon: CloudIcon,
-		subtitle: "Your SaaS can also do this.",
-		description: "Another dummy text for another feature.",
+		title: "Animations",
+		icon: Sparkles,
+		subtitle: "Bring your posts to life with stunning animations.",
+		description: "Add dynamic animations, transitions, and effects to your images and videos. Create eye-catching content that captures attention and drives engagement.",
 		stack: [],
 		image: heroImage,
 		imageBorder: false,
 		highlights: [
 			{
-				title: "Benefit 1",
+				title: "Rich Effects",
 				description:
-					"This is an awesome benefit. And below you can see some reasons why. This is basically just a dummy text.",
+					"Choose from hundreds of animation presets including fades, slides, zooms, and particle effects.",
+				icon: Sparkles,
+			},
+			{
+				title: "Custom Animations",
+				description:
+					"Create your own animations with our timeline editor. Full control over timing, easing, and motion paths.",
 				icon: WandIcon,
 			},
 			{
-				title: "Benefit 2",
+				title: "Real-time Preview",
 				description:
-					"This is an awesome benefit. And below you can see some reasons why. This is basically just a dummy text.",
+					"See your animations come to life instantly with our real-time preview. No rendering delays.",
 				icon: ComputerIcon,
-			},
-			{
-				title: "Benefit 3",
-				description:
-					"This is an awesome benefit. And below you can see some reasons why. This is basically just a dummy text.",
-				icon: MobileIcon,
 			},
 		],
 	},
 	{
 		id: "feature3",
-		title: "Feature 3",
-		icon: PaperclipIcon,
-		subtitle: "We even got a third one.",
+		title: "Media Library",
+		icon: Image,
+		subtitle: "Organize and manage all your content in one place.",
 		description:
-			"Of course your SaaS will have more features than this, but this is just a dummy text.",
+			"Keep track of all your posts, videos, images, and animations. Organize by tags, categories, or projects. Access your content from anywhere.",
 		stack: [],
 		image: heroImage,
 		imageBorder: false,
 		highlights: [
 			{
-				title: "Benefit 1",
+				title: "Smart Organization",
 				description:
-					"This is an awesome benefit. And below you can see some reasons why. This is basically just a dummy text.",
+					"Tag and categorize your content for easy discovery. Search by keywords, tags, or content type.",
 				icon: WandIcon,
 			},
 			{
-				title: "Benefit 2",
+				title: "Cloud Storage",
 				description:
-					"This is an awesome benefit. And below you can see some reasons why. This is basically just a dummy text.",
-				icon: ComputerIcon,
+					"All your content is safely stored in the cloud. Access from any device, anywhere, anytime.",
+				icon: CloudIcon,
 			},
 			{
-				title: "Benefit 3",
+				title: "Version History",
 				description:
-					"This is an awesome benefit. And below you can see some reasons why. This is basically just a dummy text.",
-				icon: MobileIcon,
+					"Never lose your work. Keep track of all versions and revert to previous edits whenever needed.",
+				icon: ComputerIcon,
 			},
 		],
 	},
@@ -135,12 +136,10 @@ export function Features() {
 			<div className="container max-w-5xl">
 				<div className="mx-auto mb-6 lg:mb-0 lg:max-w-5xl lg:text-center">
 					<h2 className="font-bold text-4xl lg:text-5xl">
-						Features your clients will love
+						Everything you need to create amazing posts
 					</h2>
 					<p className="mt-6 text-balance text-lg opacity-50">
-						In this section you can showcase all the features of
-						your SaaS provides and how they can benefit your
-						clients.
+						Powerful tools to create, edit, and share stunning social media content with videos and animations.
 					</p>
 				</div>
 
